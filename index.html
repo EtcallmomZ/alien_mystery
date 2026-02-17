@@ -7,12 +7,13 @@
 </head>
 <body>
 
+  <canvas id="matrix"></canvas>
   <div class="bg-grid"></div>
 
   <div class="card">
     <div class="status-dot"></div>
     <h1 class="title">ALIEN NETWORK</h1>
-    <p class="subtitle">Incoming Transmission...</p>
+    <p class="subtitle">Human Evaluation Protocol</p>
 
     <div id="terminal" class="terminal"></div>
 
@@ -20,7 +21,14 @@
       <div id="progressBar" class="progress-bar"></div>
     </div>
 
-    <button id="actionBtn" class="hidden">ACCEPT LINK</button>
+    <!-- Interactive Form -->
+    <div id="userForm" class="hidden form-section">
+      <input id="humanName" placeholder="Enter your human name..." />
+      <input id="humanSecret" placeholder="Confess your biggest secret..." />
+      <button id="analyzeBtn">ANALYZE HUMAN</button>
+    </div>
+
+    <button id="actionBtn" class="hidden">GENERATE ALIEN ID</button>
   </div>
 
   <script src="script.js"></script>
